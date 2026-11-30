@@ -8,16 +8,17 @@ links:
   - label: GitHub
     url: "https://github.com/mpelgrim"
   - label: Email
-    url: "mailto:madeline_pelgrim@brown.edu"
+    url: "mailto:mpelgrim@stonehill.edu"
 output:
   postcards::trestles
   
 ---
  
-I am a PhD candidate at Brown University in the [**Department of Cognitive & Psychological Sciences**](https://www.brown.edu/academics/cognitive-linguistic-psychological-sciences/home). I work with Dr. Daphna Buchsbaum at the 
-[**Brown Dog Lab**](https://sites.brown.edu/browndoglab/) studying how dogs think and learn about the world around them, 
-particularly in their interactions with their human companions.
+I am a Professor of Practice in the Psychology Department at Stonehill College PhD candidate at Brown University in the [**Psychology Department at Stonehill College**](https://www.stonehill.edu/programs/psychology/). I completed my PhD in Cognitive Science from the [**Department at Cognitive and Psychological Sciences at Brown University College**](https://copsy.brown.edu/). While there I worked with with Dr. Daphna Buchsbaum at the 
+[**Brown Dog Lab**](https://sites.brown.edu/browndoglab/). 
 
-I completed my Bachelor's in Biology and Psychology at the University of Toronto. My early research
-focused on selective trust in dogs, specifically exploring dog's ability to use past informant accuracy to trust one person over another. My current work explores dogs make decisions as well as categorizing the information available to them in their daily environment using head-mounted eye-trackers. 
+I am passionate about teaching. I have taught at multiple institutions in New England, and across my courses I take a student-centered approach, emphasizing inclusivity and real-world applications. I have a Scholar level certification from the International [**Center for the Integration of Research, Teaching, and Learning**](https://cirtl.net/). 
+
+
+I completed my Bachelor's in Biology and Psychology at the University of Toronto. My early work focused on selective trust in dogs, specifically exploring dog's ability to use past informant accuracy to trust one person over another. My current research explores the minds of domestic dogs, with a focus on social cognition, visual attention, and communication between dogs and humans.
 
